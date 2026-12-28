@@ -34,10 +34,3 @@ WeatherFit/
 ├── package.json
 └── README.md
 ```
-
----
-
-## Role & Scope
-
-- **Backend & API Integration**: Built Spring Boot REST endpoints, JPA persistence, and external API integrations (KMA Weather & Kakao Map/Local).
-- **Archive Note**: Legacy undergraduate team project preserved for system architecture and external API integration reference.
